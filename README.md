@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋What's Up, have a blessed day ☦️</h1>
+<h1 align="center">Hey 👋What's Up, have a blessed day. ☦️</h1>
 
 ###
 
